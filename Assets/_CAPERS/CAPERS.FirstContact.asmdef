@@ -1,0 +1,5 @@
+﻿{
+    "name": "CAPERS.FirstContact",
+    "rootNamespace": "Capers",
+    "references": ["Unity.InputSystem", "Unity.XR.Interaction.Toolkit", "Unity.XR.Management", "Unity.XR.OpenXR", "Unity.TextMeshPro", "UnityEngine.UI"]
+}

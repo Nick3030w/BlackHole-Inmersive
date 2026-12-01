@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 841595b81bc26b64abf5ce2e4d7cec6c, type: 3}
+  m_Name: CalidadRelativista
+  m_EditorClassIdentifier: 
+  profiles:
+  - name: Performance
+    scale: 0.3
+    steps: 320
+    radialStep: 0.115
+    fourthOrder: 0
+    skyMip: 0.9
+  - name: Balanced
+    scale: 0.43
+    steps: 450
+    radialStep: 0.098
+    fourthOrder: 1
+    skyMip: 0.65
+  - name: Cinematic
+    scale: 0.6
+    steps: 560
+    radialStep: 0.072
+    fourthOrder: 1
+    skyMip: 0.4
+  - name: Research
+    scale: 0.75
+    steps: 740
+    radialStep: 0.052
+    fourthOrder: 1
+    skyMip: 0.35

@@ -1,0 +1,5 @@
+﻿{
+    "name": "CAPERS.FirstContact.PlayModeTests",
+    "references": ["CAPERS.FirstContact", "UnityEngine.UI", "Unity.XR.Interaction.Toolkit"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

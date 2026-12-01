@@ -1,0 +1,6 @@
+﻿{
+    "name": "CAPERS.FirstContact.EditModeTests",
+    "references": ["CAPERS.FirstContact"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}
